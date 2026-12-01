@@ -4147,12 +4147,22 @@ release:
 - **The app SHOWS that version too** (bottom right of the Settings
   screen, from beta.20.1). `src/app/CMakeLists.txt` reads `MyAppVersion`
   out of the `.iss` at configure time and passes it as
-  `INKWYRD_VERSION_STRING`, so the `.iss` stays the single place to bump;
+  `INKWYRD_VERSION_STRING`, so the `.iss` is where the full version string
+  lives;
   the `.iss` is in `CMAKE_CONFIGURE_DEPENDS`, without which editing it
   alone would leave a stale version compiled in. JUCE's own version can't
   carry it - Windows' numeric fields hold four numbers, not "beta.20.1" -
   and "0.1.0" is identical for every beta, so it answers nothing when
   someone reports a bug.
+- **TWO files carry the version, not one.** `installer/InkwyrdAudio.iss`'s
+  `MyAppVersion` has the full string (`0.1.10-beta`), and
+  `project(InkwyrdAudio VERSION ...)` in the root `CMakeLists.txt` has the
+  numeric part (`0.1.10`). `project()` runs before the `.iss` can be read,
+  so it has to be a literal. Bumping only the `.iss` is a **configure
+  error**, not a silent mismatch: the check right after it compares the two
+  and fails the build. That is working as intended, and it is the thing to
+  remember when a release build suddenly will not configure. Hit during the
+  0.1.10-beta release, which is why this bullet exists.
 - **Each release is its own GitHub Release** (a new tag per version,
   e.g. `v0.2.1-beta`), not one release with its asset silently swapped
   out - keeps a stable download link per version and a real changelog
