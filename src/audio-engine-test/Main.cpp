@@ -3285,7 +3285,7 @@ namespace
 
             addButton(play, "Play", "transport.play");
             addButton(stop, "Stop", "transport.stop");
-            addButton(fade, "Fade out", "transport.fadeout");
+            addButton(fade, "Fade\nout", "transport.fadeout");
             addButton(skip, "Skip", "transport.skip");
             addButton(shuffle, "Shuffle: On", "toggle.shuffle");
             shuffle.setToggleState(true, juce::dontSendNotification);

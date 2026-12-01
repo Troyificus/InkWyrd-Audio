@@ -113,7 +113,7 @@ THEMES = {
 # Each shipped skin's version. Bump one when its art or skin.json changes,
 # so the app replaces users' untouched copies of the old one (and never an
 # edited copy - see ExampleSkins.cpp). Pixel Phosphor was 1 in beta.31.
-VERSIONS = {"phosphor": 2, "amber": 1, "midnight": 1, "contrast": 1}
+VERSIONS = {"phosphor": 3, "amber": 2, "midnight": 2, "contrast": 2}
 
 
 def apply_theme(key):
@@ -266,7 +266,6 @@ GLYPHS = {
     "transport.pause": ["XX..XX", "XX..XX", "XX..XX", "XX..XX", "XX..XX", "XX..XX", "XX..XX"],
     "transport.stop": ["XXXXXXX"] * 7,
     "transport.skip": ["X.....XX", "XXX...XX", "XXXXX.XX", "XXXXXXXX", "XXXXX.XX", "XXX...XX", "X.....XX"],
-    "transport.fadeout": ["X......", "X......", "X.X....", "X.X....", "X.X.X..", "X.X.X..", "X.X.X.X"],
     "close": ["X...X", ".X.X.", "..X..", ".X.X.", "X...X"],
     "minimise": [".....", ".....", ".....", ".....", "XXXXX"],
     "maximise": ["XXXXX", "X...X", "X...X", "X...X", "XXXXX"],
@@ -630,7 +629,11 @@ def build(out, textures_dir, name, font_dir=None, version=1):
         s["titlebutton" + st] = title_button(st)
         for g in ("close", "minimise", "maximise"):
             s[f"icon.{g}{st}"] = title_icon(g, st)
-    for g in ("transport.play", "transport.pause", "transport.stop", "transport.skip", "transport.fadeout"):
+    # No transport.fadeout. Play, Stop and Skip wear glyphs that need no
+    # explaining; "fade out" has no such picture, and an invented one read
+    # as a volume meter. Leaving it out means drawButtonText falls through
+    # to the button's own label, which says what it does in words.
+    for g in ("transport.play", "transport.pause", "transport.stop", "transport.skip"):
         for st in ("", "@over", "@down", "@disabled"):
             s[f"icon.{g}{st}"] = icon(g, st)
     for t in ("toggle.crossfade", "toggle.loop"):

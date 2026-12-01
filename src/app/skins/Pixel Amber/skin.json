@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "Pixel Amber",
-  "version": 1,
+  "version": 2,
   "logo": "logo.png",
   "colours": {
     "background": "#080502",
@@ -194,7 +194,7 @@
       },
       "icon.close": {
         "rect": [
-          144,
+          108,
           79,
           5,
           5
@@ -202,16 +202,16 @@
       },
       "icon.minimise": {
         "rect": [
-          24,
-          88,
+          144,
+          79,
           5,
           5
         ]
       },
       "icon.maximise": {
         "rect": [
-          6,
-          88,
+          126,
+          79,
           5,
           5
         ]
@@ -232,15 +232,15 @@
       },
       "icon.close@over": {
         "rect": [
-          0,
-          88,
+          120,
+          79,
           5,
           5
         ]
       },
       "icon.minimise@over": {
         "rect": [
-          36,
+          0,
           88,
           5,
           5
@@ -248,8 +248,8 @@
       },
       "icon.maximise@over": {
         "rect": [
-          18,
-          88,
+          138,
+          79,
           5,
           5
         ]
@@ -270,7 +270,7 @@
       },
       "icon.close@down": {
         "rect": [
-          150,
+          114,
           79,
           5,
           5
@@ -278,23 +278,23 @@
       },
       "icon.minimise@down": {
         "rect": [
-          30,
-          88,
+          150,
+          79,
           5,
           5
         ]
       },
       "icon.maximise@down": {
         "rect": [
-          12,
-          88,
+          132,
+          79,
           5,
           5
         ]
       },
       "icon.transport.play": {
         "rect": [
-          136,
+          100,
           67,
           8,
           8
@@ -302,23 +302,23 @@
       },
       "icon.transport.play@over": {
         "rect": [
-          9,
-          79,
+          127,
+          67,
           8,
           8
         ]
       },
       "icon.transport.play@down": {
         "rect": [
-          0,
-          79,
+          118,
+          67,
           8,
           8
         ]
       },
       "icon.transport.play@disabled": {
         "rect": [
-          145,
+          109,
           67,
           8,
           8
@@ -326,7 +326,7 @@
       },
       "icon.transport.pause": {
         "rect": [
-          54,
+          18,
           79,
           7,
           8
@@ -334,7 +334,7 @@
       },
       "icon.transport.pause@over": {
         "rect": [
-          78,
+          42,
           79,
           7,
           8
@@ -342,7 +342,7 @@
       },
       "icon.transport.pause@down": {
         "rect": [
-          70,
+          34,
           79,
           7,
           8
@@ -350,7 +350,7 @@
       },
       "icon.transport.pause@disabled": {
         "rect": [
-          62,
+          26,
           79,
           7,
           8
@@ -358,15 +358,15 @@
       },
       "icon.transport.stop": {
         "rect": [
-          18,
-          79,
+          136,
+          67,
           8,
           8
         ]
       },
       "icon.transport.stop@over": {
         "rect": [
-          45,
+          9,
           79,
           8,
           8
@@ -374,7 +374,7 @@
       },
       "icon.transport.stop@down": {
         "rect": [
-          36,
+          0,
           79,
           8,
           8
@@ -382,8 +382,8 @@
       },
       "icon.transport.stop@disabled": {
         "rect": [
-          27,
-          79,
+          145,
+          67,
           8,
           8
         ]
@@ -420,41 +420,9 @@
           8
         ]
       },
-      "icon.transport.fadeout": {
-        "rect": [
-          100,
-          67,
-          8,
-          8
-        ]
-      },
-      "icon.transport.fadeout@over": {
-        "rect": [
-          127,
-          67,
-          8,
-          8
-        ]
-      },
-      "icon.transport.fadeout@down": {
-        "rect": [
-          118,
-          67,
-          8,
-          8
-        ]
-      },
-      "icon.transport.fadeout@disabled": {
-        "rect": [
-          109,
-          67,
-          8,
-          8
-        ]
-      },
       "icon.toggle.crossfade": {
         "rect": [
-          86,
+          50,
           79,
           7,
           7
@@ -462,7 +430,7 @@
       },
       "icon.toggle.crossfade@on": {
         "rect": [
-          94,
+          58,
           79,
           7,
           7
@@ -470,7 +438,7 @@
       },
       "icon.toggle.loop": {
         "rect": [
-          102,
+          66,
           79,
           7,
           7
@@ -478,7 +446,7 @@
       },
       "icon.toggle.loop@on": {
         "rect": [
-          110,
+          74,
           79,
           7,
           7
@@ -518,7 +486,7 @@
       },
       "slider.track": {
         "rect": [
-          131,
+          95,
           79,
           12,
           5
@@ -532,7 +500,7 @@
       },
       "slider.fill": {
         "rect": [
-          118,
+          82,
           79,
           12,
           5

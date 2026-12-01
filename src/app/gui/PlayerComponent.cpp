@@ -376,7 +376,11 @@ void PlayerComponent::updatePlayButtonText()
 
     stopButton.setEnabled(playlist.isPlaying());
     fadeOutButton.setEnabled(playlist.isPlaying() && !playlist.isFadingOut());
-    fadeOutButton.setButtonText(playlist.isFadingOut() ? "Fading..." : "Fade out");
+
+    // Stacked, because the button is as narrow as Play and Stop beside it
+    // and "Fade out" on one line would either shrink to nothing or force
+    // the whole row wider. drawButtonText already lays out two lines.
+    fadeOutButton.setButtonText(playlist.isFadingOut() ? "Fading..." : "Fade\nout");
 }
 
 void PlayerComponent::updateCrossfadeToggleText()
@@ -613,7 +617,10 @@ void PlayerComponent::resized()
     buttonRow.removeFromLeft(rowGap);
     stopButton.setBounds(buttonRow.removeFromLeft(fittedButtonWidth(h1, 70, { "Stop" })));
     buttonRow.removeFromLeft(rowGap);
-    fadeOutButton.setBounds(buttonRow.removeFromLeft(fittedButtonWidth(h1, 95, { "Fade out", "Fading..." })));
+    // Measured per LINE, not on the whole label: the widest thing this
+    // button ever shows on one line is "Fading...", and sizing it to the
+    // two stacked words plus a newline would leave it needlessly wide.
+    fadeOutButton.setBounds(buttonRow.removeFromLeft(fittedButtonWidth(h1, 80, { "Fading...", "Fade" })));
     buttonRow.removeFromLeft(rowGap);
     skipButton.setBounds(buttonRow.removeFromLeft(fittedButtonWidth(h1, 80, { "Skip" })));
     buttonRow.removeFromLeft(rowGap);
