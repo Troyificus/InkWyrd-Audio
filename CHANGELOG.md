@@ -14,6 +14,28 @@ Numbering changed at 0.1.1-beta - see the release process section of
 CLAUDE.md. Everything below `0.1.1-beta` uses the older
 `0.1.0-beta.NN` scheme, where the leading `0.1.0` never moved.
 
+## v0.1.10-beta - what's playing, where everything else can see it
+
+*2026-12-01*
+
+### Stream overlays can show what Inkwyrd is playing
+
+Inkwyrd now tells Windows what it is playing, the same way Spotify and
+your browser do. That means the track appears in the volume popup's
+media panel, and any "now playing" overlay for a stream can pick it up:
+title, artist, album, track number and the cover art from the file's
+own tags.
+
+Nothing to set up and nothing to switch on. Point your overlay at
+Windows' media info, as it almost certainly already does, and Inkwyrd
+turns up in it.
+
+### Your keyboard's media keys work
+
+Play/pause, stop and next track, from anywhere, without bringing the
+Player window to the front first. There is deliberately no previous
+track, because Inkwyrd has never had one to offer.
+
 ## v0.1.9-beta - the windows that stopped following
 
 *2026-11-18*

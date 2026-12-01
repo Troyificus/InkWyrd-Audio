@@ -105,7 +105,11 @@ the same ground in more detail.
 **Control and comfort**
 - A **Stream Deck** plugin for skip, shuffle, mic, sound effects, fade
   out, the Killswitch and scenes.
-- Keyboard shortcuts on the Player window.
+- Keyboard shortcuts on the Player window, and your keyboard's own
+  media keys.
+- **What's playing is published to Windows**, so it shows in the volume
+  popup's media panel and any "now playing" stream overlay can read it,
+  with the cover art.
 - Six windows that snap together and remember where you left them.
 - **Skins**: change the colours, fonts and logo, or go further and draw
   the buttons, sliders and window frames from your own pixel art, the
@@ -1140,6 +1144,9 @@ tracks.)
 | **Up / Down** | Master volume up / down |
 | **M** | Mic on / off |
 | **Esc** | Killswitch: silence every sound effect |
+
+Your keyboard's **media keys** (play/pause, stop, next track) work from
+anywhere, not just when the Player window is focused.
 
 **Elsewhere:**
 
